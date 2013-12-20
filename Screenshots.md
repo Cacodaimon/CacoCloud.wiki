@@ -1,5 +1,3 @@
-Description text is coming soon.
-
 ## Password Manager
 ### All passwords are encrypted on the server
 ![Alt attribute text Here](Images/Password_Manager_-_Key.png)
