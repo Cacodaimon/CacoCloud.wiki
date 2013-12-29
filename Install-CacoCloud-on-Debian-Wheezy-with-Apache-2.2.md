@@ -30,7 +30,7 @@ npm install -g grunt-cli
 **CacoCloud** should be served via https, therefore you need a self-signed certificate.
 
 ```
-mkdir /etc/httpd/ssl
+mkdir /etc/apache2/ssl
 openssl req -new -x509 -days 365 -nodes -out /etc/apache2/ssl/caco-cloud.pem -keyout /etc/apache2/ssl/caco-cloud.key
 ```
 ### Install CacoCloud
