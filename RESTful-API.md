@@ -10,15 +10,53 @@ The API uses [Basic access authentication](http://en.wikipedia.org/wiki/Basic_ac
 ## Versioning
 The current api version is **1**, each example request in this document is build against version 1.
 
-## Response
-Each API response is a JSON document...
+## JSON
+The API speaks JSON, requests with payload like POST or PUT and each REQUEST is a JSON document.
+Each response has the same structure, the status field is equal to the HTTP status code, the response property contains the response object or array:
+
+```
+{
+  "status": 200,
+  "response": …
+}
+``` 
 
 ## bookmark
-GET api/1/bookmark
-POST api/1/bookmark
-GET api/1/bookmark/:id
-PUT api/1/bookmark/:id
-DELETE api/1/bookmark/:id
+**GET api/1/bookmark**
+
+```
+{
+  "status": 200,
+  "response": [
+    {"url": "https:\/\/github.com/Cacodaimon/CacoCloud", "name": "Cacodaimon/CacoCloud", "date": 1390523848, "id": 1},
+    {"url": "http:\/\/www.cacodaemon.de", "name": "Cacomania", "date": 1390524132, "id": 2},
+  ]
+}
+```
+
+**POST api/1/bookmark**
+
+**GET api/1/bookmark/:id**
+
+Example request `api/1/bookmark/1`:
+
+
+```
+{
+  "status": 200,
+  "response": { 
+    "url": "https:\/\/github.com/Cacodaimon/CacoCloud",
+    "name": "Cacodaimon/CacoCloud",
+    "date": 1390523848,
+    "id": 1
+  }
+}
+``` 
+
+**PUT api/1/bookmark/:id**
+
+**DELETE api/1/bookmark/:id**
+
 ## feed
 &hellip;
 ## config
