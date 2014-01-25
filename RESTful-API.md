@@ -2,7 +2,7 @@
 
 # RESTful API
 
-The CacoCloud backend is a rich RESTful API providing all functionality needed for the AngularJS based frontend and further frontends like a Android or iOS Client&hellip;Existing fribi.js based tests ensures the backward compatibility.
+The CacoCloud backend is a rich RESTful API providing all functionality needed for the AngularJS based frontend and further frontends like a Android or iOS Client&hellip; . Existing fribi.js based tests ensures the backward compatibility.
 
 ## Authentication 
 The API uses http://en.wikipedia.org/wiki/Basic_access_authentication) which makes accessing the API as easy as possible, but it this means you should run CacoCLoud only with [HTTPS](http://en.wikipedia.org/wiki/HTTP_Secure)!
