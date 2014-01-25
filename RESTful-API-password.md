@@ -56,7 +56,7 @@ A **key** for en- and decrypting the passwords has to be provided with each requ
 
 > Get a password by its id
 
-**Example request** `api/1/password/zxcvbn/1`
+**Example request** `api/1/password/zxcvbn/3`
 
 **Example response**
 
