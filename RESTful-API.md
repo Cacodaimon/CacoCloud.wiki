@@ -1,5 +1,3 @@
-**This is a uncomplete draft!**
-
 # RESTful API
 
 The CacoCloud backend is a rich RESTful API providing all functionality needed for the AngularJS based frontend and further frontends like a Android or iOS Client&hellip; . Existing fribi.js based tests ensures the backward compatibility.
@@ -29,5 +27,4 @@ Each response has the same structure, the status field is equal to the HTTP stat
 
 ## [password](https://github.com/Cacodaimon/CacoCloud/wiki/RESTful-API-password)
 
-## mail
-&hellip;
+## [mail](https://github.com/Cacodaimon/CacoCloud/wiki/RESTful-API-mail)
