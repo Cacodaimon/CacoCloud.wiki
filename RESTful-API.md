@@ -23,9 +23,11 @@ Each response has the same structure, the status field is equal to the HTTP stat
 
 ## [bookmark](https://github.com/Cacodaimon/CacoCloud/wiki/RESTful-API---bookmark)
 
-## feed
-&hellip;
+## [feed](https://github.com/Cacodaimon/CacoCloud/wiki/RESTful-API-feed)
+
 ## [config](https://github.com/Cacodaimon/CacoCloud/wiki/RESTful-API-config)
+
 ## [password](https://github.com/Cacodaimon/CacoCloud/wiki/RESTful-API-password)
+
 ## mail
 &hellip;
