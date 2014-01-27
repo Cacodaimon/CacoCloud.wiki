@@ -9,16 +9,16 @@
   "status": 200,
   "response": [
     {
-      "url": "https:\/\/github.com/Cacodaimon/CacoCloud", 
+      "url":  "https:\/\/github.com/Cacodaimon/CacoCloud", 
       "name": "Cacodaimon/CacoCloud", 
       "date": 1390523848, 
-      "id": 1
+      "id":   1
     },
     {
-      "url": "http:\/\/www.cacodaemon.de", 
+      "url":  "http:\/\/www.cacodaemon.de", 
       "name": "Cacomania", 
       "date": 1390524132, 
-      "id": 2
+      "id":   2
     },
   ]
 }
@@ -58,10 +58,10 @@ Example request `api/1/bookmark/1`
 {
   "status": 200,
   "response": { 
-    "url": "https:\/\/github.com/Cacodaimon/CacoCloud",
+    "url":  "https:\/\/github.com/Cacodaimon/CacoCloud",
     "name": "Cacodaimon/CacoCloud",
     "date": 1390523848,
-    "id": 1
+    "id":   1
   }
 }
 ``` 
@@ -83,7 +83,7 @@ Example request `api/1/bookmark/1`
 
 ```
 {
-  "status": 200,
+  "status":   200,
   "response": 3
 }
 ```
@@ -98,7 +98,7 @@ Example request `api/1/bookmark/1`
 
 ```
 {
-  "status": 200,
+  "status":   200,
   "response": 3
 }
 ```
