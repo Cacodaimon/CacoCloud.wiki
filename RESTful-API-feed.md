@@ -247,3 +247,44 @@ Example request `api/1/feed/1`
 ## GET api/1/feed/calculate-update-interval
 
 > Calculates an optimal update interval for each feed.
+
+## POST api/1/feed/item/queue/:id
+
+> Enqueue a feed item.
+> The feed item queue is a kind of "Pick items for later reading".
+
+**Example request** `api/1/feed/item/1`
+
+**Example response**
+
+```
+{
+   "status":   201,
+   "response": 1
+}
+```
+
+## Get api/1/feed/item/queue
+
+> Dequeue a feed item.
+
+**Example request** `api/1/feed/item`
+
+**Example response**
+
+```
+{
+   "status":   200,
+   "response":{
+      "uuid":    "tag:cacodaemon.de,2013-02-19:790f1dccea4a63e35c0f233a76af29ff\/8ae9a8a6a6477e5b852f379897afd85a",
+      "id_feed": 1,
+      "title":   "A simple RESTful AngularJS bookmark app",
+      "author":  null,
+      "content": "Many many text...",
+      "url":     "http:\/\/cacodaemon.de\/index.php?id=44",
+      "date":    1367864820,
+      "read":    1,
+      "id":      1
+   }
+}
+```
