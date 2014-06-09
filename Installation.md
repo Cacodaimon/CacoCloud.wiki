@@ -1,2 +1,3 @@
 * [Install CacoCloud on a Raspberry Pi with Arch Linux and nginx](https://github.com/Cacodaimon/CacoCloud/wiki/Install-CacoCloud-on-a-Raspberry-Pi-with-Arch-Linux-and-nginx)
 * [Install CacoCloud on Debian Wheezy with Apache 2.2](https://github.com/Cacodaimon/CacoCloud/wiki/Install-CacoCloud-on-Debian-Wheezy-with-Apache-2.2)
+* [Install CacoCloud on Windows with IIS](https://github.com/Cacodaimon/CacoCloud/wiki/Install-CacoCloud-on-Windows-with-IIS)
