@@ -18,7 +18,7 @@ Alternatively, after IIS is installed, [WebPI](http://www.microsoft.com/web/down
 ###Configuring CacoCloud
 1. Access your website by going to `<siteroot>\install\`.  This will start the installation.  Follow the steps.  If any of the Next buttons fail to move you to the next page, check your URL Rewrite rules for the `public\install` folder.
 1. Delete the `install` folder once it has completed.
-1. To add additional users, drop to the CLI and run this command (which assumes PHP is in PATH; if not, type the full path of the PHP executable) from within the cacocloud folder created earlier: `php.exe cli/run_cli.php --cli=Caco\Slim\Auth\UserManagement -a create -u <USER_NAME> -p <PASSWORD>`.
+1. To add additional users, drop to the CLI and run this command (which assumes PHP is in PATH; if not, type the full path of the PHP executable) from within the cacocloud folder created earlier: `php.exe cli\run_cli.php --cli="Caco\Slim\Auth\UserManagement" -a create -u <USER_NAME> -p <PASSWORD>`.
 
 This is the entire contents of the web.config file for the URL Rewrite rule.  If you feel you need more rules for other modules, or have existing rules, just use the <rewrite> section.
 ```
